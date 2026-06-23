@@ -8,10 +8,8 @@ const nextConfig = {
       { protocol: "https", hostname: "i.pravatar.cc" },
     ],
   },
-  // Demo-deploy safety net: don't let a stray lint/type nit block the Vercel
-  // build for the client preview. Run `npm run build` locally and remove these
-  // once it passes clean before the production launch.
-  eslint: { ignoreDuringBuilds: true },
+  // Demo-deploy safety net: don't let a stray type error block the Vercel
+  // preview build. Remove this once `npm run build` passes clean for launch.
   typescript: { ignoreBuildErrors: true },
 };
 
